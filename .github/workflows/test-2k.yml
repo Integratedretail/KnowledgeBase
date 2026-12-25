@@ -1,0 +1,39 @@
+# Only for the branch test/github-pages-actions-2k. Must not be merged. It has no right to deploy.
+name: Test 2K (no deployment)
+
+on:
+  push:
+    branches: [test/github-pages-actions-2k]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: node --version
+      - run: npm ci
+      - run: npm run build
+      - name: Same check as before a deployment
+        run: node .github/scripts/check-site.mjs
+      - name: Old pages against the published branch
+        run: |
+          mkdir "$RUNNER_TEMP/live"
+          git archive origin/gh-pages | tar -x -C "$RUNNER_TEMP/live"
+          node .github/test-2k/preserve.mjs "$RUNNER_TEMP/live" build 2
+      - name: English search in Chrome
+        run: node .github/test-2k/search.mjs build pilot
+      - name: Build again with one Thai and one Indonesian test page
+        run: node .github/test-2k/add-test-pages.mjs && npm run build -- --out-dir "$RUNNER_TEMP/languages"
+      - name: Thai, Indonesian and English search in Chrome
+        run: node .github/test-2k/search.mjs "$RUNNER_TEMP/languages" languages
