@@ -1,0 +1,17 @@
+{
+    "schema": "global-kb-site/1",
+    "pages": {
+        "GCK-A-001:en": {
+            "file": "en/gck-a-001.md",
+            "address": "/docs/cegid-y2/en/release-locked-register-gck-a-001",
+            "source_sha256": "a4edb411460fd6ba98ef2dfda62f0f6b20442cb684899718142f77f7462d9f37",
+            "page_sha256": "a85b94e864bc319228c2edeedb9bd9d5e9ccb228985017969cab3cb6304d5436"
+        }
+    },
+    "files": {
+        "en/gck-a-001.md": "a85b94e864bc319228c2edeedb9bd9d5e9ccb228985017969cab3cb6304d5436",
+        "en/_category_.json": "05fe1da3022e5cd263e95387be3557697ece3ccbd47cf4d88e08759a3620c58e",
+        "_category_.json": "889c61f2fe2fbcbc88bf8e7a611fcbc4289fa43a9cf7ccc5718f19e649798073"
+    },
+    "withdrawn": {}
+}
