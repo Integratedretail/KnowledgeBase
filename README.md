@@ -37,9 +37,9 @@ npm run build
 
 ## Deploy to GitHub Pages
 
-```bash
-GIT_USER=<your GitHub username> npm run deploy
-```
+Every push to `main` runs `.github/workflows/deploy.yml`: build, check, deploy,
+then a look at the live site. It uses the token that GitHub gives to each run,
+no personal token. In **Settings > Pages** the source must be **GitHub Actions**.
 
-Builds the site and pushes the `build/` output to the `gh-pages` branch,
-which GitHub Pages is configured to serve from.
+**Run workflow** builds and checks a branch but never deploys. To publish an
+earlier version again, open its run for `main` and choose **Re-run all jobs**.

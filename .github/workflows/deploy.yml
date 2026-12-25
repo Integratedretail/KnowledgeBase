@@ -3,34 +3,91 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
-  workflow_dispatch: {}
+  workflow_dispatch: {} # builds and checks only, never deploys
 
+# One run at a time. A deployment that has started is always finished.
 concurrency:
-  group: pages-deploy
-  cancel-in-progress: true
+  group: pages-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: false
 
-permissions:
-  contents: read
+permissions: {}
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      run: ${{ github.run_id }}-${{ github.run_attempt }}
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
         with:
-          node-version: 20
+          persist-credentials: false
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
           cache: npm
+
+      - name: Read the Pages settings
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Check the custom domain
+        env:
+          HOST: ${{ steps.pages.outputs.host }}
+        run: |
+          if [ "$HOST" != "$(cat static/CNAME)" ]; then
+            echo '::error::The custom domain in Settings > Pages is not the domain in static/CNAME.'
+            exit 1
+          fi
 
       - run: npm ci
       - run: npm run build
 
-      - name: Deploy to gh-pages
-        uses: peaceiris/actions-gh-pages@v4
+      - name: Check the built site
+        run: node .github/scripts/check-site.mjs
+
+      - uses: actions/upload-pages-artifact@v5
         with:
-          personal_token: ${{ secrets.DEPLOY_TOKEN }}
-          publish_dir: ./build
-          publish_branch: gh-pages
-          user_name: 'github-actions[bot]'
-          user_email: 'github-actions[bot]@users.noreply.github.com'
+          path: build
+
+  deploy:
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
+
+  verify:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check that the live site is this build
+        env:
+          URL: ${{ needs.deploy.outputs.page_url }}
+          RUN: ${{ needs.build.outputs.run }}
+        run: |
+          for i in $(seq 1 40); do
+            if curl -fsS --max-time 20 "${URL%/}/build-info.json?run=$RUN-$i" | grep -qF "\"run\":\"$RUN\""; then
+              echo 'The live site is this build.'
+              exit 0
+            fi
+            sleep 15
+          done
+          echo '::error::The deployment ended, but the live site is not this build yet.'
+          exit 1
