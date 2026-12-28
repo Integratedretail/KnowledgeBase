@@ -45,6 +45,10 @@ Jika masih ada yang berjualan di register ini, pekerjaannya bisa terganggu.
 - Langkah ini hanya untuk Front Office. Untuk Live Store, tanyakan ke IR Support. (saran Integrated Retail)
 - Lihat dulu apakah Front Office terbuka dua kali di komputer ini. Jika ya, pakai jendela yang pertama. (saran Integrated Retail)
 
+## Artikel terkait
+
+- [Bagaimana cara menutup hari penjualan, dan mengapa penutupan ditolak?](/docs/cegid-y2/id/close-the-sales-day-gck-a-005)
+
 ## Sumber dan referensi
 
 - Cegid, Cegid Retail Y2 - Functional Documentation, Version 26: Front Office Getting Started, halaman 723 - [Buka halaman Cegid](https://retail-docs.cegid.cloud/r/en-US/Y2/Core/Functional_Doc/Version-26/Front-Office-Getting-Started/691)

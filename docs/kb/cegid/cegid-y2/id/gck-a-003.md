@@ -38,7 +38,7 @@ Penjualan belum lengkap di Y2 sampai integrasi selesai, dan penutupan harian dit
 ## Langkah
 
 1. Selesaikan struk yang sedang berjalan. Pada pertanyaan `Do you want to quit standalone mode?` atau `Do you want to switch to Connected mode?`, pilih `Return to Connected mode now`, atau tunda 30 menit. Front Office menutup dan membuka lagi.
-2. Jika pertanyaan itu tidak muncul padahal jaringan sudah kembali, selesaikan struknya dan keluar dari layar kasir dengan `[Close]`. Di sebagian register, Y2 baru menawarkan connected mode saat itu. Jika Y2 memberi tahu bahwa server belum tersedia, jangan pilih `Close and leave standalone mode`: itu memulai penutupan harian. Pilih opsi itu hanya untuk menutup hari penjualan saat server masih belum tersedia.
+2. Jika pertanyaan itu tidak muncul padahal jaringan sudah kembali, selesaikan struknya dan keluar dari layar kasir dengan `[Close]`. Di sebagian register, Y2 baru menawarkan connected mode saat itu. Jika Y2 memberi tahu bahwa server belum tersedia, jangan pilih `Close and leave standalone mode`: itu memulai penutupan harian. Pilih opsi itu hanya untuk menutup hari penjualan saat server masih belum tersedia (artikel GCK-A-005).
 3. Tunggu fase pertama selesai. Fase ini berjalan sendiri, tidak bisa dihentikan, dan register tidak bisa dipakai selama itu.
 4. Saat Y2 bertanya apakah struk offline akan diintegrasikan, jawab Yes. Sebagian register memulai integrasi sendiri tanpa pertanyaan ini.
 5. Jika tadi menjawab No, jalankan nanti di `Front Office > Sales receipts > Daily operations > Sales integration/Interactive`. Lakukan ini di setiap register yang tadi offline. Jika menu ini tidak terlihat, tanyakan ke administrator Anda.
@@ -63,6 +63,7 @@ Penjualan belum lengkap di Y2 sampai integrasi selesai, dan penutupan harian dit
 ## Artikel terkait
 
 - [Apa yang harus saya lakukan saat kasir kehilangan koneksi ke server?](/docs/cegid-y2/id/checkout-loses-server-connection-gck-a-002)
+- [Bagaimana cara menutup hari penjualan, dan mengapa penutupan ditolak?](/docs/cegid-y2/id/close-the-sales-day-gck-a-005)
 
 ## Sumber dan referensi
 

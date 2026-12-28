@@ -11,7 +11,7 @@
             "file": "id/gck-a-001.md",
             "address": "/docs/cegid-y2/id/release-locked-register-gck-a-001",
             "source_sha256": "a4edb411460fd6ba98ef2dfda62f0f6b20442cb684899718142f77f7462d9f37",
-            "page_sha256": "7425c0c3cfe5e494283de6391306dfac6992ef02bb72791796e587821901b95d"
+            "page_sha256": "7e3d49c58fa760fe2fb935d0d411fc69ee0efb0e6f83c5cc93375f497df79252"
         },
         "GCK-A-002:en": {
             "file": "en/gck-a-002.md",
@@ -35,7 +35,7 @@
             "file": "id/gck-a-003.md",
             "address": "/docs/cegid-y2/id/recover-offline-receipts-gck-a-003",
             "source_sha256": "bf60d40d35ca64f6de72332a1c4d1c3777e29124a242604fd108937c2bc807cd",
-            "page_sha256": "f7f7a11fb4fb4934030983909d4aa95a79ecb9ffa515d2c4aa2306c313acc5c9"
+            "page_sha256": "17ff6f82046a52a96615ae6ca03493678aab3830a2d99ea38edba4de4aa68a7c"
         },
         "GCK-A-004:en": {
             "file": "en/gck-a-004.md",
@@ -53,7 +53,13 @@
             "file": "en/gck-a-005.md",
             "address": "/docs/cegid-y2/en/close-the-sales-day-gck-a-005",
             "source_sha256": "11db3e10d370508fbb86d9dcadac85417555943d14f9de7fea5e3cb71cd4819f",
-            "page_sha256": "74236b3b6a29c6c444052ee225f84cd4787985de01f26e04bd6f1982cbf69042"
+            "page_sha256": "cbfb9c750ddf41f38ed34fcaf55fa5e0edd4b677773d36beb680956ef510a3d3"
+        },
+        "GCK-A-005:id": {
+            "file": "id/gck-a-005.md",
+            "address": "/docs/cegid-y2/id/close-the-sales-day-gck-a-005",
+            "source_sha256": "11db3e10d370508fbb86d9dcadac85417555943d14f9de7fea5e3cb71cd4819f",
+            "page_sha256": "894c34a8f6651074a52928dae19d13ff4240a6ab82256d5f275f9ade2207791f"
         },
         "GCK-A-006:en": {
             "file": "en/gck-a-006.md",
@@ -70,14 +76,15 @@
     },
     "files": {
         "en/gck-a-001.md": "ff9048b4a8d043ea3e1fc12a99c6dd6add4795fa2a32be522cec5f1c8283838d",
-        "id/gck-a-001.md": "7425c0c3cfe5e494283de6391306dfac6992ef02bb72791796e587821901b95d",
+        "id/gck-a-001.md": "7e3d49c58fa760fe2fb935d0d411fc69ee0efb0e6f83c5cc93375f497df79252",
         "en/gck-a-002.md": "c93848a730681056482fdab017cec1377d5d307ab423d9fad6a8faed76412fa9",
         "id/gck-a-002.md": "761be54411980cb44e191b3dfad232e8fb366715a71453be010cebc158cdf9bc",
         "en/gck-a-003.md": "780699b1ef669d51fd2e7a6365204a6369e8701efc34cd9c8afe76937588f2ea",
-        "id/gck-a-003.md": "f7f7a11fb4fb4934030983909d4aa95a79ecb9ffa515d2c4aa2306c313acc5c9",
+        "id/gck-a-003.md": "17ff6f82046a52a96615ae6ca03493678aab3830a2d99ea38edba4de4aa68a7c",
         "en/gck-a-004.md": "e840b7ea1a277fee2b758d5c0a1beecfc784e69273175b0d3243adb79ca2d855",
         "id/gck-a-004.md": "9b141ac71df7f36d948a75e9ef377b5fb20e2152f7d6ad561d8906ff925ead87",
-        "en/gck-a-005.md": "74236b3b6a29c6c444052ee225f84cd4787985de01f26e04bd6f1982cbf69042",
+        "en/gck-a-005.md": "cbfb9c750ddf41f38ed34fcaf55fa5e0edd4b677773d36beb680956ef510a3d3",
+        "id/gck-a-005.md": "894c34a8f6651074a52928dae19d13ff4240a6ab82256d5f275f9ade2207791f",
         "en/gck-a-006.md": "97cdca1181b466fd22ebd0e88b20bd8796fca2fd7deed175c59c09581432d2e9",
         "id/gck-a-006.md": "dbb29328a2e396cf7aba0a22b5c096921c57a517620889b5852144e705605f87",
         "en/_category_.json": "05fe1da3022e5cd263e95387be3557697ece3ccbd47cf4d88e08759a3620c58e",

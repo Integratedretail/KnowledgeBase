@@ -10,12 +10,15 @@ keywords: ["Cegid Retail Y2","V26","Front Office","GCK-A-005","close","day","end
 <head>
   <html lang="en" />
   <link rel="alternate" hrefLang="en" href="https://kb.integratedretail.com/docs/cegid-y2/en/close-the-sales-day-gck-a-005" />
+  <link rel="alternate" hrefLang="id" href="https://kb.integratedretail.com/docs/cegid-y2/id/close-the-sales-day-gck-a-005" />
   <link rel="alternate" hrefLang="x-default" href="https://kb.integratedretail.com/docs/cegid-y2/en/close-the-sales-day-gck-a-005" />
 </head>
 
 The daily closing ends the sales day. If register control is switched on, it compares the counted money with the sales. In connected mode the closing is refused while offline receipts are not integrated.
 
 **Product:** Cegid Retail Y2 · **Version:** V26 · **Module:** Front Office · **Article:** GCK-A-005
+
+**Other languages:** [Bahasa Indonesia](/docs/cegid-y2/id/close-the-sales-day-gck-a-005)
 
 :::warning
 
