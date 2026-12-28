@@ -10,12 +10,15 @@ keywords: ["Cegid Retail Y2","V26","Inventory","GCK-A-006","stock","take","stock
 <head>
   <html lang="en" />
   <link rel="alternate" hrefLang="en" href="https://kb.integratedretail.com/docs/cegid-y2/en/validate-inventory-count-gck-a-006" />
+  <link rel="alternate" hrefLang="id" href="https://kb.integratedretail.com/docs/cegid-y2/id/validate-inventory-count-gck-a-006" />
   <link rel="alternate" hrefLang="x-default" href="https://kb.integratedretail.com/docs/cegid-y2/en/validate-inventory-count-gck-a-006" />
 </head>
 
 The validation corrects the computer stock by the difference between the counted quantity and the reference stock of the count list. The reference stock is the stock when the list was created or, for a list with another inventory date, the stock on the morning of that date. Later sales are kept.
 
 **Product:** Cegid Retail Y2 · **Version:** V26 · **Module:** Inventory · **Article:** GCK-A-006
+
+**Other languages:** [Bahasa Indonesia](/docs/cegid-y2/id/validate-inventory-count-gck-a-006)
 
 :::warning
 
