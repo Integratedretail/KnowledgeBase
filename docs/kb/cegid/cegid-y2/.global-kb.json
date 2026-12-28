@@ -5,7 +5,7 @@
             "file": "en/gck-a-001.md",
             "address": "/docs/cegid-y2/en/release-locked-register-gck-a-001",
             "source_sha256": "a4edb411460fd6ba98ef2dfda62f0f6b20442cb684899718142f77f7462d9f37",
-            "page_sha256": "a85b94e864bc319228c2edeedb9bd9d5e9ccb228985017969cab3cb6304d5436"
+            "page_sha256": "05891c947bdec3552d2bb290169284908f2835d1b34a8b40b84be11a18f1dbbf"
         },
         "GCK-A-002:en": {
             "file": "en/gck-a-002.md",
@@ -17,13 +17,19 @@
             "file": "en/gck-a-003.md",
             "address": "/docs/cegid-y2/en/recover-offline-receipts-gck-a-003",
             "source_sha256": "bf60d40d35ca64f6de72332a1c4d1c3777e29124a242604fd108937c2bc807cd",
-            "page_sha256": "d73558dc3ebfc0cd6063c1cf25dbe4909d72a30846c45c499f5f2c1b1ad8c4bd"
+            "page_sha256": "8bb095f4d2a0990f6fd6026ad0bfd114e7e8504be1df577d36b1bf25fbdac1c1"
         },
         "GCK-A-004:en": {
             "file": "en/gck-a-004.md",
             "address": "/docs/cegid-y2/en/cancel-receipt-or-correct-payment-gck-a-004",
             "source_sha256": "6fc7e6413466ce1d13affcc733be6b2233ceb0b7118c47db73bf62bfd16d1220",
             "page_sha256": "6e7a74f6a829ad5b3bd780190f829442b9b51c2f20af6149edd1b2fc9754e343"
+        },
+        "GCK-A-005:en": {
+            "file": "en/gck-a-005.md",
+            "address": "/docs/cegid-y2/en/close-the-sales-day-gck-a-005",
+            "source_sha256": "11db3e10d370508fbb86d9dcadac85417555943d14f9de7fea5e3cb71cd4819f",
+            "page_sha256": "74236b3b6a29c6c444052ee225f84cd4787985de01f26e04bd6f1982cbf69042"
         },
         "GCK-A-006:en": {
             "file": "en/gck-a-006.md",
@@ -33,10 +39,11 @@
         }
     },
     "files": {
-        "en/gck-a-001.md": "a85b94e864bc319228c2edeedb9bd9d5e9ccb228985017969cab3cb6304d5436",
+        "en/gck-a-001.md": "05891c947bdec3552d2bb290169284908f2835d1b34a8b40b84be11a18f1dbbf",
         "en/gck-a-002.md": "b7641f662cd7c8a912f38e2c0fb5adbe1eaec5eb24755208f41093fffd114b66",
-        "en/gck-a-003.md": "d73558dc3ebfc0cd6063c1cf25dbe4909d72a30846c45c499f5f2c1b1ad8c4bd",
+        "en/gck-a-003.md": "8bb095f4d2a0990f6fd6026ad0bfd114e7e8504be1df577d36b1bf25fbdac1c1",
         "en/gck-a-004.md": "6e7a74f6a829ad5b3bd780190f829442b9b51c2f20af6149edd1b2fc9754e343",
+        "en/gck-a-005.md": "74236b3b6a29c6c444052ee225f84cd4787985de01f26e04bd6f1982cbf69042",
         "en/gck-a-006.md": "e7411ce0f1afcf37e1da3559e518376bc7a95daef82b4ab1bb151ece33ec2c67",
         "en/_category_.json": "05fe1da3022e5cd263e95387be3557697ece3ccbd47cf4d88e08759a3620c58e",
         "_category_.json": "889c61f2fe2fbcbc88bf8e7a611fcbc4289fa43a9cf7ccc5718f19e649798073"

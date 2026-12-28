@@ -35,7 +35,7 @@ Sales are missing in Y2 until the integration is finished, and the daily closing
 ## Steps
 
 1. Finish the current receipt. At the question `Do you want to quit standalone mode?` or `Do you want to switch to Connected mode?` choose `Return to Connected mode now`, or postpone for 30 minutes. Front Office closes and opens again.
-2. If the question does not come although the network is back, finish the receipt and leave the checkout with `[Close]`. On some registers Y2 proposes the connected mode only then. If Y2 says that the server is not yet available, do not choose `Close and leave standalone mode`: this starts the daily closing. Choose it only to close the sales day while the server is still not available.
+2. If the question does not come although the network is back, finish the receipt and leave the checkout with `[Close]`. On some registers Y2 proposes the connected mode only then. If Y2 says that the server is not yet available, do not choose `Close and leave standalone mode`: this starts the daily closing. Choose it only to close the sales day while the server is still not available (article GCK-A-005).
 3. Wait until the first phase is finished. It runs by itself, cannot be interrupted, and the register cannot be used meanwhile.
 4. When Y2 asks whether the offline receipts should be integrated, answer Yes. Some registers start the integration by themselves, without this question.
 5. If you answered No, start it later: `Front Office > Sales receipts > Daily operations > Sales integration/Interactive`. Do this on every register that was offline. If you do not see this menu, ask your administrator.
@@ -60,6 +60,7 @@ Sales are missing in Y2 until the integration is finished, and the daily closing
 ## Related articles
 
 - [What should I do when the checkout loses the server connection?](/docs/cegid-y2/en/checkout-loses-server-connection-gck-a-002)
+- [How do I close the sales day, and why is the closing refused?](/docs/cegid-y2/en/close-the-sales-day-gck-a-005)
 
 ## Source and references
 

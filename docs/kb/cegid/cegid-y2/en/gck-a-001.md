@@ -42,6 +42,10 @@ If someone is still selling on this register, their work can be disturbed.
 - These steps are for Front Office only. For Live Store, ask IR Support. (advice of Integrated Retail)
 - First look whether Front Office is open twice on this computer. If it is, use the first window. (advice of Integrated Retail)
 
+## Related articles
+
+- [How do I close the sales day, and why is the closing refused?](/docs/cegid-y2/en/close-the-sales-day-gck-a-005)
+
 ## Source and references
 
 - Cegid, Cegid Retail Y2 - Functional Documentation, Version 26: Front Office Getting Started, page 723 - [Open the Cegid page](https://retail-docs.cegid.cloud/r/en-US/Y2/Core/Functional_Doc/Version-26/Front-Office-Getting-Started/691)
