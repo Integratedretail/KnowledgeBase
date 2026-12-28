@@ -89,13 +89,19 @@
             "file": "en/gck-a-006.md",
             "address": "/docs/cegid-y2/en/validate-inventory-count-gck-a-006",
             "source_sha256": "fad06136d41e38b3edd52eb45d75bc731310dc234659ec309bd23fb8c0d65dc3",
-            "page_sha256": "97cdca1181b466fd22ebd0e88b20bd8796fca2fd7deed175c59c09581432d2e9"
+            "page_sha256": "a1bf8948b1219a90cb1da02da41ae66cd3d3f5a3fdd25620a64a324ac8cd5a7a"
+        },
+        "GCK-A-006:th": {
+            "file": "th/gck-a-006.md",
+            "address": "/docs/cegid-y2/th/validate-inventory-count-gck-a-006",
+            "source_sha256": "fad06136d41e38b3edd52eb45d75bc731310dc234659ec309bd23fb8c0d65dc3",
+            "page_sha256": "48b5fe7e5c5e2350489db8287c1b7d541a67a128fb4f977ef8de7597e2a67a2c"
         },
         "GCK-A-006:id": {
             "file": "id/gck-a-006.md",
             "address": "/docs/cegid-y2/id/validate-inventory-count-gck-a-006",
             "source_sha256": "fad06136d41e38b3edd52eb45d75bc731310dc234659ec309bd23fb8c0d65dc3",
-            "page_sha256": "dbb29328a2e396cf7aba0a22b5c096921c57a517620889b5852144e705605f87"
+            "page_sha256": "b413741b55297c56afc8b3b81c60ed8d9f78f4770c427c458d0a7c9bd585979c"
         }
     },
     "files": {
@@ -113,8 +119,9 @@
         "id/gck-a-004.md": "22a0d859a40f8ee9173e8a24c8868542115133a1898cc866b9092868f5354815",
         "en/gck-a-005.md": "cbfb9c750ddf41f38ed34fcaf55fa5e0edd4b677773d36beb680956ef510a3d3",
         "id/gck-a-005.md": "894c34a8f6651074a52928dae19d13ff4240a6ab82256d5f275f9ade2207791f",
-        "en/gck-a-006.md": "97cdca1181b466fd22ebd0e88b20bd8796fca2fd7deed175c59c09581432d2e9",
-        "id/gck-a-006.md": "dbb29328a2e396cf7aba0a22b5c096921c57a517620889b5852144e705605f87",
+        "en/gck-a-006.md": "a1bf8948b1219a90cb1da02da41ae66cd3d3f5a3fdd25620a64a324ac8cd5a7a",
+        "th/gck-a-006.md": "48b5fe7e5c5e2350489db8287c1b7d541a67a128fb4f977ef8de7597e2a67a2c",
+        "id/gck-a-006.md": "b413741b55297c56afc8b3b81c60ed8d9f78f4770c427c458d0a7c9bd585979c",
         "en/_category_.json": "05fe1da3022e5cd263e95387be3557697ece3ccbd47cf4d88e08759a3620c58e",
         "th/_category_.json": "aa01adf13510f7c2ec589ff7cbbb76eea390312547ec25faaa7d29a8e330a9df",
         "id/_category_.json": "7f527689417cbf17ae5c710c430997bff078cad72a29690305ee89f0359c1a24",

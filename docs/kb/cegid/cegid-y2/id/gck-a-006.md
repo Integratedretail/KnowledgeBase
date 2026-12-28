@@ -10,6 +10,7 @@ keywords: ["Cegid Retail Y2","V26","Inventory","GCK-A-006","stok","opname","hitu
 <head>
   <html lang="id" />
   <link rel="alternate" hrefLang="en" href="https://kb.integratedretail.com/docs/cegid-y2/en/validate-inventory-count-gck-a-006" />
+  <link rel="alternate" hrefLang="th" href="https://kb.integratedretail.com/docs/cegid-y2/th/validate-inventory-count-gck-a-006" />
   <link rel="alternate" hrefLang="id" href="https://kb.integratedretail.com/docs/cegid-y2/id/validate-inventory-count-gck-a-006" />
   <link rel="alternate" hrefLang="x-default" href="https://kb.integratedretail.com/docs/cegid-y2/en/validate-inventory-count-gck-a-006" />
 </head>
@@ -18,7 +19,7 @@ Validasi mengoreksi stok sistem sebesar selisih antara jumlah yang dihitung dan 
 
 **Produk:** Cegid Retail Y2 · **Versi:** V26 · **Modul:** Inventory · **Artikel:** GCK-A-006
 
-**Bahasa lain:** [English](/docs/cegid-y2/en/validate-inventory-count-gck-a-006)
+**Bahasa lain:** [English](/docs/cegid-y2/en/validate-inventory-count-gck-a-006) · [ไทย](/docs/cegid-y2/th/validate-inventory-count-gck-a-006)
 
 :::warning
 

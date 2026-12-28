@@ -10,6 +10,7 @@ keywords: ["Cegid Retail Y2","V26","Inventory","GCK-A-006","stock","take","stock
 <head>
   <html lang="en" />
   <link rel="alternate" hrefLang="en" href="https://kb.integratedretail.com/docs/cegid-y2/en/validate-inventory-count-gck-a-006" />
+  <link rel="alternate" hrefLang="th" href="https://kb.integratedretail.com/docs/cegid-y2/th/validate-inventory-count-gck-a-006" />
   <link rel="alternate" hrefLang="id" href="https://kb.integratedretail.com/docs/cegid-y2/id/validate-inventory-count-gck-a-006" />
   <link rel="alternate" hrefLang="x-default" href="https://kb.integratedretail.com/docs/cegid-y2/en/validate-inventory-count-gck-a-006" />
 </head>
@@ -18,7 +19,7 @@ The validation corrects the computer stock by the difference between the counted
 
 **Product:** Cegid Retail Y2 · **Version:** V26 · **Module:** Inventory · **Article:** GCK-A-006
 
-**Other languages:** [Bahasa Indonesia](/docs/cegid-y2/id/validate-inventory-count-gck-a-006)
+**Other languages:** [ไทย](/docs/cegid-y2/th/validate-inventory-count-gck-a-006) · [Bahasa Indonesia](/docs/cegid-y2/id/validate-inventory-count-gck-a-006)
 
 :::warning
 
