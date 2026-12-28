@@ -10,6 +10,7 @@ keywords: ["Cegid Retail Y2","V26","Front Office","GCK-A-003","penjualan","offli
 <head>
   <html lang="id" />
   <link rel="alternate" hrefLang="en" href="https://kb.integratedretail.com/docs/cegid-y2/en/recover-offline-receipts-gck-a-003" />
+  <link rel="alternate" hrefLang="th" href="https://kb.integratedretail.com/docs/cegid-y2/th/recover-offline-receipts-gck-a-003" />
   <link rel="alternate" hrefLang="id" href="https://kb.integratedretail.com/docs/cegid-y2/id/recover-offline-receipts-gck-a-003" />
   <link rel="alternate" hrefLang="x-default" href="https://kb.integratedretail.com/docs/cegid-y2/en/recover-offline-receipts-gck-a-003" />
 </head>
@@ -18,7 +19,7 @@ Struk dari standalone mode baru lengkap di Y2 setelah diintegrasikan.
 
 **Produk:** Cegid Retail Y2 · **Versi:** V26 · **Modul:** Front Office · **Artikel:** GCK-A-003
 
-**Bahasa lain:** [English](/docs/cegid-y2/en/recover-offline-receipts-gck-a-003)
+**Bahasa lain:** [English](/docs/cegid-y2/en/recover-offline-receipts-gck-a-003) · [ไทย](/docs/cegid-y2/th/recover-offline-receipts-gck-a-003)
 
 :::warning
 
