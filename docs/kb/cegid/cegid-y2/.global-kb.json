@@ -41,7 +41,13 @@
             "file": "en/gck-a-004.md",
             "address": "/docs/cegid-y2/en/cancel-receipt-or-correct-payment-gck-a-004",
             "source_sha256": "6fc7e6413466ce1d13affcc733be6b2233ceb0b7118c47db73bf62bfd16d1220",
-            "page_sha256": "6e7a74f6a829ad5b3bd780190f829442b9b51c2f20af6149edd1b2fc9754e343"
+            "page_sha256": "e840b7ea1a277fee2b758d5c0a1beecfc784e69273175b0d3243adb79ca2d855"
+        },
+        "GCK-A-004:id": {
+            "file": "id/gck-a-004.md",
+            "address": "/docs/cegid-y2/id/cancel-receipt-or-correct-payment-gck-a-004",
+            "source_sha256": "6fc7e6413466ce1d13affcc733be6b2233ceb0b7118c47db73bf62bfd16d1220",
+            "page_sha256": "9b141ac71df7f36d948a75e9ef377b5fb20e2152f7d6ad561d8906ff925ead87"
         },
         "GCK-A-005:en": {
             "file": "en/gck-a-005.md",
@@ -63,7 +69,8 @@
         "id/gck-a-002.md": "761be54411980cb44e191b3dfad232e8fb366715a71453be010cebc158cdf9bc",
         "en/gck-a-003.md": "780699b1ef669d51fd2e7a6365204a6369e8701efc34cd9c8afe76937588f2ea",
         "id/gck-a-003.md": "f7f7a11fb4fb4934030983909d4aa95a79ecb9ffa515d2c4aa2306c313acc5c9",
-        "en/gck-a-004.md": "6e7a74f6a829ad5b3bd780190f829442b9b51c2f20af6149edd1b2fc9754e343",
+        "en/gck-a-004.md": "e840b7ea1a277fee2b758d5c0a1beecfc784e69273175b0d3243adb79ca2d855",
+        "id/gck-a-004.md": "9b141ac71df7f36d948a75e9ef377b5fb20e2152f7d6ad561d8906ff925ead87",
         "en/gck-a-005.md": "74236b3b6a29c6c444052ee225f84cd4787985de01f26e04bd6f1982cbf69042",
         "en/gck-a-006.md": "e7411ce0f1afcf37e1da3559e518376bc7a95daef82b4ab1bb151ece33ec2c67",
         "en/_category_.json": "05fe1da3022e5cd263e95387be3557697ece3ccbd47cf4d88e08759a3620c58e",
