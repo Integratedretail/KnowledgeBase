@@ -10,12 +10,15 @@ keywords: ["Cegid Retail Y2","V26","Front Office","GCK-A-001","till","cash","reg
 <head>
   <html lang="en" />
   <link rel="alternate" hrefLang="en" href="https://kb.integratedretail.com/docs/cegid-y2/en/release-locked-register-gck-a-001" />
+  <link rel="alternate" hrefLang="id" href="https://kb.integratedretail.com/docs/cegid-y2/id/release-locked-register-gck-a-001" />
   <link rel="alternate" hrefLang="x-default" href="https://kb.integratedretail.com/docs/cegid-y2/en/release-locked-register-gck-a-001" />
 </head>
 
 Front Office says that a register is locked. You can release it in the settings menu, if your user has access to that menu.
 
 **Product:** Cegid Retail Y2 · **Version:** V26 · **Module:** Front Office · **Article:** GCK-A-001
+
+**Other languages:** [Bahasa Indonesia](/docs/cegid-y2/id/release-locked-register-gck-a-001)
 
 ## What is affected
 
