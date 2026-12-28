@@ -10,6 +10,7 @@ keywords: ["Cegid Retail Y2","V26","Front Office","GCK-A-005","close","day","end
 <head>
   <html lang="en" />
   <link rel="alternate" hrefLang="en" href="https://kb.integratedretail.com/docs/cegid-y2/en/close-the-sales-day-gck-a-005" />
+  <link rel="alternate" hrefLang="th" href="https://kb.integratedretail.com/docs/cegid-y2/th/close-the-sales-day-gck-a-005" />
   <link rel="alternate" hrefLang="id" href="https://kb.integratedretail.com/docs/cegid-y2/id/close-the-sales-day-gck-a-005" />
   <link rel="alternate" hrefLang="x-default" href="https://kb.integratedretail.com/docs/cegid-y2/en/close-the-sales-day-gck-a-005" />
 </head>
@@ -18,7 +19,7 @@ The daily closing ends the sales day. If register control is switched on, it com
 
 **Product:** Cegid Retail Y2 · **Version:** V26 · **Module:** Front Office · **Article:** GCK-A-005
 
-**Other languages:** [Bahasa Indonesia](/docs/cegid-y2/id/close-the-sales-day-gck-a-005)
+**Other languages:** [ไทย](/docs/cegid-y2/th/close-the-sales-day-gck-a-005) · [Bahasa Indonesia](/docs/cegid-y2/id/close-the-sales-day-gck-a-005)
 
 :::warning
 

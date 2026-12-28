@@ -10,6 +10,7 @@ keywords: ["Cegid Retail Y2","V26","Front Office","GCK-A-005","tutup","toko","ka
 <head>
   <html lang="id" />
   <link rel="alternate" hrefLang="en" href="https://kb.integratedretail.com/docs/cegid-y2/en/close-the-sales-day-gck-a-005" />
+  <link rel="alternate" hrefLang="th" href="https://kb.integratedretail.com/docs/cegid-y2/th/close-the-sales-day-gck-a-005" />
   <link rel="alternate" hrefLang="id" href="https://kb.integratedretail.com/docs/cegid-y2/id/close-the-sales-day-gck-a-005" />
   <link rel="alternate" hrefLang="x-default" href="https://kb.integratedretail.com/docs/cegid-y2/en/close-the-sales-day-gck-a-005" />
 </head>
@@ -18,7 +19,7 @@ Penutupan harian mengakhiri hari penjualan. Jika register control aktif, uang ya
 
 **Produk:** Cegid Retail Y2 · **Versi:** V26 · **Modul:** Front Office · **Artikel:** GCK-A-005
 
-**Bahasa lain:** [English](/docs/cegid-y2/en/close-the-sales-day-gck-a-005)
+**Bahasa lain:** [English](/docs/cegid-y2/en/close-the-sales-day-gck-a-005) · [ไทย](/docs/cegid-y2/th/close-the-sales-day-gck-a-005)
 
 :::warning
 

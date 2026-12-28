@@ -46,6 +46,10 @@ Front Office แจ้งว่า register ถูกล็อก คุณป�
 - ขั้นตอนนี้ใช้กับ Front Office เท่านั้น สำหรับ Live Store ให้ถาม IR Support (คำแนะนำของ Integrated Retail)
 - ดูก่อนว่าเปิด Front Office ซ้อนสองหน้าต่างบนคอมพิวเตอร์นี้หรือไม่ ถ้าใช่ ให้ใช้หน้าต่างแรก (คำแนะนำของ Integrated Retail)
 
+## บทความที่เกี่ยวข้อง
+
+- [ปิดวันขายอย่างไร และทำไมระบบไม่ให้ปิด](/docs/cegid-y2/th/close-the-sales-day-gck-a-005)
+
 ## แหล่งที่มาและเอกสารอ้างอิง
 
 - Cegid, Cegid Retail Y2 - Functional Documentation, Version 26: Front Office Getting Started, หน้า 723 - [เปิดหน้าเอกสาร Cegid](https://retail-docs.cegid.cloud/r/en-US/Y2/Core/Functional_Doc/Version-26/Front-Office-Getting-Started/691)

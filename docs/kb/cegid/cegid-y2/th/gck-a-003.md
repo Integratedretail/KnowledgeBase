@@ -39,7 +39,7 @@ keywords: ["Cegid Retail Y2","V26","Front Office","GCK-A-003","ใบเสร�
 ## ขั้นตอน
 
 1. ทำใบเสร็จปัจจุบันให้เสร็จก่อน เมื่อถามว่า `Do you want to quit standalone mode?` หรือ `Do you want to switch to Connected mode?` ให้เลือก `Return to Connected mode now` หรือเลื่อนไป 30 นาที Front Office จะปิดและเปิดใหม่
-2. ถ้าเครือข่ายกลับมาแล้วแต่ระบบไม่ถาม ให้ทำใบเสร็จให้เสร็จ แล้วออกจากหน้าขายด้วย `[Close]` บาง register จะเสนอ connected mode ตอนนั้นเท่านั้น ถ้า Y2 แจ้งว่ายังติดต่อ server ไม่ได้ อย่าเลือก `Close and leave standalone mode` เพราะจะเริ่มการปิดวัน เลือกตัวเลือกนี้เฉพาะเมื่อต้องการปิดวันขายในขณะที่ server ยังใช้ไม่ได้
+2. ถ้าเครือข่ายกลับมาแล้วแต่ระบบไม่ถาม ให้ทำใบเสร็จให้เสร็จ แล้วออกจากหน้าขายด้วย `[Close]` บาง register จะเสนอ connected mode ตอนนั้นเท่านั้น ถ้า Y2 แจ้งว่ายังติดต่อ server ไม่ได้ อย่าเลือก `Close and leave standalone mode` เพราะจะเริ่มการปิดวัน เลือกตัวเลือกนี้เฉพาะเมื่อต้องการปิดวันขายในขณะที่ server ยังใช้ไม่ได้ (บทความ GCK-A-005)
 3. รอให้ช่วงแรกเสร็จ ระบบทำงานเอง หยุดกลางคันไม่ได้ และใช้ register ไม่ได้ระหว่างนั้น
 4. เมื่อ Y2 ถามว่าจะ integrate ใบเสร็จ offline หรือไม่ ให้ตอบ Yes บาง register จะเริ่ม integrate เองโดยไม่ถาม
 5. ถ้าตอบ No ไปแล้ว ให้เริ่มภายหลังที่ `Front Office > Sales receipts > Daily operations > Sales integration/Interactive` ทำบนทุก register ที่ขายแบบ offline ในช่วงที่ผ่านมา ถ้าไม่เห็นเมนูนี้ ให้ถามผู้ดูแลระบบ
@@ -64,6 +64,7 @@ keywords: ["Cegid Retail Y2","V26","Front Office","GCK-A-003","ใบเสร�
 ## บทความที่เกี่ยวข้อง
 
 - [เมื่อหน้าขายขาดการเชื่อมต่อกับ server ต้องทำอย่างไร](/docs/cegid-y2/th/checkout-loses-server-connection-gck-a-002)
+- [ปิดวันขายอย่างไร และทำไมระบบไม่ให้ปิด](/docs/cegid-y2/th/close-the-sales-day-gck-a-005)
 
 ## แหล่งที่มาและเอกสารอ้างอิง
 
