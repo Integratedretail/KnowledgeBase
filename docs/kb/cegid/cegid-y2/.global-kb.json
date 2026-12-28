@@ -5,13 +5,19 @@
             "file": "en/gck-a-001.md",
             "address": "/docs/cegid-y2/en/release-locked-register-gck-a-001",
             "source_sha256": "a4edb411460fd6ba98ef2dfda62f0f6b20442cb684899718142f77f7462d9f37",
-            "page_sha256": "ff9048b4a8d043ea3e1fc12a99c6dd6add4795fa2a32be522cec5f1c8283838d"
+            "page_sha256": "c697b31f77141788bd0376fc323488b2acb0b7fb7b54c949804568f5179b40b4"
+        },
+        "GCK-A-001:th": {
+            "file": "th/gck-a-001.md",
+            "address": "/docs/cegid-y2/th/release-locked-register-gck-a-001",
+            "source_sha256": "a4edb411460fd6ba98ef2dfda62f0f6b20442cb684899718142f77f7462d9f37",
+            "page_sha256": "9046bc3548c41a2683683bebcc20f56559bba52b65f0eef5d65c35f8a9d12272"
         },
         "GCK-A-001:id": {
             "file": "id/gck-a-001.md",
             "address": "/docs/cegid-y2/id/release-locked-register-gck-a-001",
             "source_sha256": "a4edb411460fd6ba98ef2dfda62f0f6b20442cb684899718142f77f7462d9f37",
-            "page_sha256": "7e3d49c58fa760fe2fb935d0d411fc69ee0efb0e6f83c5cc93375f497df79252"
+            "page_sha256": "aaf9b5d3919e5ce77de661867eebec9ed79b4ec5c1ffbc2634fd2d236fca06a5"
         },
         "GCK-A-002:en": {
             "file": "en/gck-a-002.md",
@@ -75,8 +81,9 @@
         }
     },
     "files": {
-        "en/gck-a-001.md": "ff9048b4a8d043ea3e1fc12a99c6dd6add4795fa2a32be522cec5f1c8283838d",
-        "id/gck-a-001.md": "7e3d49c58fa760fe2fb935d0d411fc69ee0efb0e6f83c5cc93375f497df79252",
+        "en/gck-a-001.md": "c697b31f77141788bd0376fc323488b2acb0b7fb7b54c949804568f5179b40b4",
+        "th/gck-a-001.md": "9046bc3548c41a2683683bebcc20f56559bba52b65f0eef5d65c35f8a9d12272",
+        "id/gck-a-001.md": "aaf9b5d3919e5ce77de661867eebec9ed79b4ec5c1ffbc2634fd2d236fca06a5",
         "en/gck-a-002.md": "c93848a730681056482fdab017cec1377d5d307ab423d9fad6a8faed76412fa9",
         "id/gck-a-002.md": "761be54411980cb44e191b3dfad232e8fb366715a71453be010cebc158cdf9bc",
         "en/gck-a-003.md": "780699b1ef669d51fd2e7a6365204a6369e8701efc34cd9c8afe76937588f2ea",
@@ -88,6 +95,7 @@
         "en/gck-a-006.md": "97cdca1181b466fd22ebd0e88b20bd8796fca2fd7deed175c59c09581432d2e9",
         "id/gck-a-006.md": "dbb29328a2e396cf7aba0a22b5c096921c57a517620889b5852144e705605f87",
         "en/_category_.json": "05fe1da3022e5cd263e95387be3557697ece3ccbd47cf4d88e08759a3620c58e",
+        "th/_category_.json": "aa01adf13510f7c2ec589ff7cbbb76eea390312547ec25faaa7d29a8e330a9df",
         "id/_category_.json": "7f527689417cbf17ae5c710c430997bff078cad72a29690305ee89f0359c1a24",
         "_category_.json": "889c61f2fe2fbcbc88bf8e7a611fcbc4289fa43a9cf7ccc5718f19e649798073"
     },
