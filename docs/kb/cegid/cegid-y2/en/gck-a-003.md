@@ -57,6 +57,10 @@ Sales are missing in Y2 until the integration is finished, and the daily closing
 - If the connection drops during the first phase, do not sell on this register. Contact IR Support. (advice of Integrated Retail)
 - If Y2 says that a payment is not available and shows a list, choose the voucher that the customer really used. If you do not find it, write down the voucher number and tell the person responsible. Otherwise the voucher could be used a second time.
 
+## Related articles
+
+- [What should I do when the checkout loses the server connection?](/docs/cegid-y2/en/checkout-loses-server-connection-gck-a-002)
+
 ## Source and references
 
 - Cegid, Cegid Retail Y2 - Functional Documentation, Version 26: Restoring Communications, page 771, 772 - [Open the Cegid page](https://retail-docs.cegid.cloud/r/en-US/Y2/Core/Functional_Doc/Version-26/Restoring-Communications/741)
