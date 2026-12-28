@@ -23,7 +23,13 @@
             "file": "en/gck-a-003.md",
             "address": "/docs/cegid-y2/en/recover-offline-receipts-gck-a-003",
             "source_sha256": "bf60d40d35ca64f6de72332a1c4d1c3777e29124a242604fd108937c2bc807cd",
-            "page_sha256": "8bb095f4d2a0990f6fd6026ad0bfd114e7e8504be1df577d36b1bf25fbdac1c1"
+            "page_sha256": "780699b1ef669d51fd2e7a6365204a6369e8701efc34cd9c8afe76937588f2ea"
+        },
+        "GCK-A-003:id": {
+            "file": "id/gck-a-003.md",
+            "address": "/docs/cegid-y2/id/recover-offline-receipts-gck-a-003",
+            "source_sha256": "bf60d40d35ca64f6de72332a1c4d1c3777e29124a242604fd108937c2bc807cd",
+            "page_sha256": "5ae8e0b92557be827e8a5c777aa9f477350ef1675dc7f732f701eb3469b2d718"
         },
         "GCK-A-004:en": {
             "file": "en/gck-a-004.md",
@@ -48,7 +54,8 @@
         "en/gck-a-001.md": "ff9048b4a8d043ea3e1fc12a99c6dd6add4795fa2a32be522cec5f1c8283838d",
         "id/gck-a-001.md": "7425c0c3cfe5e494283de6391306dfac6992ef02bb72791796e587821901b95d",
         "en/gck-a-002.md": "b7641f662cd7c8a912f38e2c0fb5adbe1eaec5eb24755208f41093fffd114b66",
-        "en/gck-a-003.md": "8bb095f4d2a0990f6fd6026ad0bfd114e7e8504be1df577d36b1bf25fbdac1c1",
+        "en/gck-a-003.md": "780699b1ef669d51fd2e7a6365204a6369e8701efc34cd9c8afe76937588f2ea",
+        "id/gck-a-003.md": "5ae8e0b92557be827e8a5c777aa9f477350ef1675dc7f732f701eb3469b2d718",
         "en/gck-a-004.md": "6e7a74f6a829ad5b3bd780190f829442b9b51c2f20af6149edd1b2fc9754e343",
         "en/gck-a-005.md": "74236b3b6a29c6c444052ee225f84cd4787985de01f26e04bd6f1982cbf69042",
         "en/gck-a-006.md": "e7411ce0f1afcf37e1da3559e518376bc7a95daef82b4ab1bb151ece33ec2c67",

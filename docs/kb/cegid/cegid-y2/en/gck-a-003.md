@@ -10,12 +10,15 @@ keywords: ["Cegid Retail Y2","V26","Front Office","GCK-A-003","offline","sales",
 <head>
   <html lang="en" />
   <link rel="alternate" hrefLang="en" href="https://kb.integratedretail.com/docs/cegid-y2/en/recover-offline-receipts-gck-a-003" />
+  <link rel="alternate" hrefLang="id" href="https://kb.integratedretail.com/docs/cegid-y2/id/recover-offline-receipts-gck-a-003" />
   <link rel="alternate" hrefLang="x-default" href="https://kb.integratedretail.com/docs/cegid-y2/en/recover-offline-receipts-gck-a-003" />
 </head>
 
 Receipts from standalone mode are only complete in Y2 after they are integrated.
 
 **Product:** Cegid Retail Y2 · **Version:** V26 · **Module:** Front Office · **Article:** GCK-A-003
+
+**Other languages:** [Bahasa Indonesia](/docs/cegid-y2/id/recover-offline-receipts-gck-a-003)
 
 :::warning
 
