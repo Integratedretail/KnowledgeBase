@@ -61,6 +61,10 @@ keywords: ["Cegid Retail Y2","V26","Front Office","GCK-A-003","ใบเสร�
 - ถ้าการเชื่อมต่อหลุดระหว่างช่วงแรก อย่าขายบน register นี้ ให้ติดต่อ IR Support (คำแนะนำของ Integrated Retail)
 - ถ้า Y2 แจ้งว่าการชำระเงินนี้ใช้ไม่ได้ (unavailable) และแสดงรายการ ให้เลือก voucher ที่ลูกค้าใช้จริง ถ้าไม่พบ ให้จดเลข voucher และแจ้งผู้รับผิดชอบ มิฉะนั้น voucher อาจถูกใช้อีกครั้ง
 
+## บทความที่เกี่ยวข้อง
+
+- [เมื่อหน้าขายขาดการเชื่อมต่อกับ server ต้องทำอย่างไร](/docs/cegid-y2/th/checkout-loses-server-connection-gck-a-002)
+
 ## แหล่งที่มาและเอกสารอ้างอิง
 
 - Cegid, Cegid Retail Y2 - Functional Documentation, Version 26: Restoring Communications, หน้า 771, 772 - [เปิดหน้าเอกสาร Cegid](https://retail-docs.cegid.cloud/r/en-US/Y2/Core/Functional_Doc/Version-26/Restoring-Communications/741)

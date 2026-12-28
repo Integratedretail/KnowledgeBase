@@ -10,6 +10,7 @@ keywords: ["Cegid Retail Y2","V26","Front Office","GCK-A-002","mesin","kasir","i
 <head>
   <html lang="id" />
   <link rel="alternate" hrefLang="en" href="https://kb.integratedretail.com/docs/cegid-y2/en/checkout-loses-server-connection-gck-a-002" />
+  <link rel="alternate" hrefLang="th" href="https://kb.integratedretail.com/docs/cegid-y2/th/checkout-loses-server-connection-gck-a-002" />
   <link rel="alternate" hrefLang="id" href="https://kb.integratedretail.com/docs/cegid-y2/id/checkout-loses-server-connection-gck-a-002" />
   <link rel="alternate" hrefLang="x-default" href="https://kb.integratedretail.com/docs/cegid-y2/en/checkout-loses-server-connection-gck-a-002" />
 </head>
@@ -18,7 +19,7 @@ Front Office bisa tetap berjualan tanpa server lewat standalone mode, jika regis
 
 **Produk:** Cegid Retail Y2 · **Versi:** V26 · **Modul:** Front Office · **Artikel:** GCK-A-002
 
-**Bahasa lain:** [English](/docs/cegid-y2/en/checkout-loses-server-connection-gck-a-002)
+**Bahasa lain:** [English](/docs/cegid-y2/en/checkout-loses-server-connection-gck-a-002) · [ไทย](/docs/cegid-y2/th/checkout-loses-server-connection-gck-a-002)
 
 ## Dampaknya
 
