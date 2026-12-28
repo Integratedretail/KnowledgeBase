@@ -10,6 +10,7 @@ keywords: ["Cegid Retail Y2","V26","Front Office","GCK-A-004","batal","void","sa
 <head>
   <html lang="id" />
   <link rel="alternate" hrefLang="en" href="https://kb.integratedretail.com/docs/cegid-y2/en/cancel-receipt-or-correct-payment-gck-a-004" />
+  <link rel="alternate" hrefLang="th" href="https://kb.integratedretail.com/docs/cegid-y2/th/cancel-receipt-or-correct-payment-gck-a-004" />
   <link rel="alternate" hrefLang="id" href="https://kb.integratedretail.com/docs/cegid-y2/id/cancel-receipt-or-correct-payment-gck-a-004" />
   <link rel="alternate" hrefLang="x-default" href="https://kb.integratedretail.com/docs/cegid-y2/en/cancel-receipt-or-correct-payment-gck-a-004" />
 </head>
@@ -18,7 +19,7 @@ Penjualan yang sudah selesai bisa dibatalkan, atau hanya metode pembayarannya ya
 
 **Produk:** Cegid Retail Y2 · **Versi:** V26 · **Modul:** Front Office · **Artikel:** GCK-A-004
 
-**Bahasa lain:** [English](/docs/cegid-y2/en/cancel-receipt-or-correct-payment-gck-a-004)
+**Bahasa lain:** [English](/docs/cegid-y2/en/cancel-receipt-or-correct-payment-gck-a-004) · [ไทย](/docs/cegid-y2/th/cancel-receipt-or-correct-payment-gck-a-004)
 
 :::warning
 

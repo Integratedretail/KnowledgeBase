@@ -10,6 +10,7 @@ keywords: ["Cegid Retail Y2","V26","Front Office","GCK-A-004","cancel","void","w
 <head>
   <html lang="en" />
   <link rel="alternate" hrefLang="en" href="https://kb.integratedretail.com/docs/cegid-y2/en/cancel-receipt-or-correct-payment-gck-a-004" />
+  <link rel="alternate" hrefLang="th" href="https://kb.integratedretail.com/docs/cegid-y2/th/cancel-receipt-or-correct-payment-gck-a-004" />
   <link rel="alternate" hrefLang="id" href="https://kb.integratedretail.com/docs/cegid-y2/id/cancel-receipt-or-correct-payment-gck-a-004" />
   <link rel="alternate" hrefLang="x-default" href="https://kb.integratedretail.com/docs/cegid-y2/en/cancel-receipt-or-correct-payment-gck-a-004" />
 </head>
@@ -18,7 +19,7 @@ A finished sale can be cancelled, or only its payment method can be corrected, i
 
 **Product:** Cegid Retail Y2 · **Version:** V26 · **Module:** Front Office · **Article:** GCK-A-004
 
-**Other languages:** [Bahasa Indonesia](/docs/cegid-y2/id/cancel-receipt-or-correct-payment-gck-a-004)
+**Other languages:** [ไทย](/docs/cegid-y2/th/cancel-receipt-or-correct-payment-gck-a-004) · [Bahasa Indonesia](/docs/cegid-y2/id/cancel-receipt-or-correct-payment-gck-a-004)
 
 :::warning
 

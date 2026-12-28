@@ -59,13 +59,19 @@
             "file": "en/gck-a-004.md",
             "address": "/docs/cegid-y2/en/cancel-receipt-or-correct-payment-gck-a-004",
             "source_sha256": "6fc7e6413466ce1d13affcc733be6b2233ceb0b7118c47db73bf62bfd16d1220",
-            "page_sha256": "e840b7ea1a277fee2b758d5c0a1beecfc784e69273175b0d3243adb79ca2d855"
+            "page_sha256": "db35db27db02f44b9df028d4c0bf07d5eae3e6841aee000f910bb06528d223ce"
+        },
+        "GCK-A-004:th": {
+            "file": "th/gck-a-004.md",
+            "address": "/docs/cegid-y2/th/cancel-receipt-or-correct-payment-gck-a-004",
+            "source_sha256": "6fc7e6413466ce1d13affcc733be6b2233ceb0b7118c47db73bf62bfd16d1220",
+            "page_sha256": "d512913f526177ccab442f9307a26942738f33cdd63a3f500e91b5351a8a351a"
         },
         "GCK-A-004:id": {
             "file": "id/gck-a-004.md",
             "address": "/docs/cegid-y2/id/cancel-receipt-or-correct-payment-gck-a-004",
             "source_sha256": "6fc7e6413466ce1d13affcc733be6b2233ceb0b7118c47db73bf62bfd16d1220",
-            "page_sha256": "9b141ac71df7f36d948a75e9ef377b5fb20e2152f7d6ad561d8906ff925ead87"
+            "page_sha256": "22a0d859a40f8ee9173e8a24c8868542115133a1898cc866b9092868f5354815"
         },
         "GCK-A-005:en": {
             "file": "en/gck-a-005.md",
@@ -102,8 +108,9 @@
         "en/gck-a-003.md": "0f04e600d444707f09175153935acdce4233736a1fd70549ffedafb8b894ee71",
         "th/gck-a-003.md": "31476e0dd3698f7facbac8d17326d222417ed9740b028d7a2faa4c05e7e818d8",
         "id/gck-a-003.md": "6bc916ae13439c9b43b7a53e459e1c130e9cae1ba5fd2479ec66720922f517df",
-        "en/gck-a-004.md": "e840b7ea1a277fee2b758d5c0a1beecfc784e69273175b0d3243adb79ca2d855",
-        "id/gck-a-004.md": "9b141ac71df7f36d948a75e9ef377b5fb20e2152f7d6ad561d8906ff925ead87",
+        "en/gck-a-004.md": "db35db27db02f44b9df028d4c0bf07d5eae3e6841aee000f910bb06528d223ce",
+        "th/gck-a-004.md": "d512913f526177ccab442f9307a26942738f33cdd63a3f500e91b5351a8a351a",
+        "id/gck-a-004.md": "22a0d859a40f8ee9173e8a24c8868542115133a1898cc866b9092868f5354815",
         "en/gck-a-005.md": "cbfb9c750ddf41f38ed34fcaf55fa5e0edd4b677773d36beb680956ef510a3d3",
         "id/gck-a-005.md": "894c34a8f6651074a52928dae19d13ff4240a6ab82256d5f275f9ade2207791f",
         "en/gck-a-006.md": "97cdca1181b466fd22ebd0e88b20bd8796fca2fd7deed175c59c09581432d2e9",
