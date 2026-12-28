@@ -60,6 +60,10 @@ Penjualan belum lengkap di Y2 sampai integrasi selesai, dan penutupan harian dit
 - Jika koneksi putus saat fase pertama, jangan berjualan di register ini. Hubungi IR Support. (saran Integrated Retail)
 - Jika Y2 memberi tahu bahwa suatu pembayaran tidak tersedia dan menampilkan daftar, pilih voucher yang benar-benar dipakai pelanggan. Jika tidak ada, catat nomor voucher-nya dan beri tahu penanggung jawab. Jika tidak, voucher itu bisa dipakai untuk kedua kalinya.
 
+## Artikel terkait
+
+- [Apa yang harus saya lakukan saat kasir kehilangan koneksi ke server?](/docs/cegid-y2/id/checkout-loses-server-connection-gck-a-002)
+
 ## Sumber dan referensi
 
 - Cegid, Cegid Retail Y2 - Functional Documentation, Version 26: Restoring Communications, halaman 771, 772 - [Buka halaman Cegid](https://retail-docs.cegid.cloud/r/en-US/Y2/Core/Functional_Doc/Version-26/Restoring-Communications/741)
